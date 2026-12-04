@@ -295,8 +295,9 @@
       }).join('');
     }
 
-    // Camera and photo scans always show a pass. The gate still stores the real
-    // result (including a failed or repeat scan) on v2_ScanLog for later matching.
+    // Camera and 拍照掃碼 still post the scan unchanged. The gate keeps the real
+    // result and timestamp. A duplicate / already-admitted response shows yellow
+    // 再次入場. Any other response shows green 通過. No response shows 請再掃.
     var SCAN_DENY = /無效|拒絕|REJECT|DENY|已入場|已作廢|簽名錯誤|失敗/i;
 
     function scanLine(value) {
@@ -305,23 +306,46 @@
       return text;
     }
 
-    function showScanPass(res) {
+    function isReentry(res) {
       res = res || {};
+      var result = String(res.result || '').trim().toUpperCase();
+      var title = String(res.result_title || '');
+      var message = String(res.message || '');
+      var status = String(res.ticket_status || res.status || '');
+      var color = String(res.color || '');
+      if (result === 'DUP' || result === 'DUPLICATE') return true;
+      if (title.indexOf('已入場') >= 0 || title.indexOf('重複') >= 0) return true;
+      if (color === 'green' || result === 'OK' || result === 'PASS' || result === 'CONFIRMED' || result === 'SUCCESS') return false;
+      if (message.indexOf('重複') >= 0 || message.indexOf('已入場') >= 0) return true;
+      if (color === 'red' && status.indexOf('已入場') >= 0) return true;
+      return false;
+    }
+
+    function showScanFace(color, tag, res) {
       var name = scanLine(res.customer_name);
       var product = scanLine(res.product_name || res.product_label);
       var ticket = scanLine(res.ticket_id);
-      flash.className = 'show green';
-      document.getElementById('fTag').textContent = '通過✅';
+      flash.className = 'show ' + color;
+      document.getElementById('fTag').textContent = tag;
       document.getElementById('fName').textContent = name;
       document.getElementById('fMeta').textContent = product && ticket ? (product + '\n' + ticket) : (product || ticket);
       document.getElementById('fMeta').style.whiteSpace = 'pre-line';
       document.getElementById('fSub').textContent = '';
-      beep('green');
-      pushLog({ color: 'green', result_title: '通過✅', customer_name: name });
+      beep(color);
+      pushLog({ color: color, result_title: tag, customer_name: name });
       setStatus('對準門票 QR');
       freezeUntil = Date.now() + 2500;
       cooldownUntil = Date.now() + 8000;
       busy = false;
+    }
+
+    function showScanPass(res) {
+      res = res || {};
+      if (isReentry(res)) {
+        showScanFace('yellow', '再次入場', res);
+        return;
+      }
+      showScanFace('green', '通過✅', res);
     }
 
     function showScanRetry(message) {
