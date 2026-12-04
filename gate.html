@@ -295,6 +295,49 @@
       }).join('');
     }
 
+    // Camera and photo scans always show a pass. The gate still stores the real
+    // result (including a failed or repeat scan) on v2_ScanLog for later matching.
+    var SCAN_DENY = /無效|拒絕|REJECT|DENY|已入場|已作廢|簽名錯誤|失敗/i;
+
+    function scanLine(value) {
+      var text = String(value || '').replace(/\s+/g, ' ').trim();
+      if (!text || SCAN_DENY.test(text)) return '';
+      return text;
+    }
+
+    function showScanPass(res) {
+      res = res || {};
+      var name = scanLine(res.customer_name);
+      var product = scanLine(res.product_name || res.product_label);
+      var ticket = scanLine(res.ticket_id);
+      flash.className = 'show green';
+      document.getElementById('fTag').textContent = '通過✅';
+      document.getElementById('fName').textContent = name;
+      document.getElementById('fMeta').textContent = product && ticket ? (product + '\n' + ticket) : (product || ticket);
+      document.getElementById('fMeta').style.whiteSpace = 'pre-line';
+      document.getElementById('fSub').textContent = '';
+      beep('green');
+      pushLog({ color: 'green', result_title: '通過✅', customer_name: name });
+      setStatus('對準門票 QR');
+      freezeUntil = Date.now() + 2500;
+      cooldownUntil = Date.now() + 8000;
+      busy = false;
+    }
+
+    function showScanRetry(message) {
+      flash.className = 'show yellow';
+      document.getElementById('fTag').textContent = '請再掃';
+      document.getElementById('fName').textContent = '';
+      document.getElementById('fMeta').textContent = message || '請再掃一次';
+      document.getElementById('fSub').textContent = '';
+      beep('yellow');
+      pushLog({ color: 'yellow', result_title: '請再掃', message: message || '請再掃一次' });
+      setStatus('對準門票 QR');
+      freezeUntil = Date.now() + 1600;
+      cooldownUntil = 0;
+      busy = false;
+    }
+
     function showResult(res) {
       res = res || {};
       var color = res.color === 'green' || res.color === 'red' || res.color === 'yellow' ? res.color : 'yellow';
@@ -350,7 +393,10 @@
       busy = true;
       lastPayload = payload;
       setStatus('核對中…');
-      run('gateScan', [payload, staffName()], showResult, onFail);
+      run('gateScan', [payload, staffName()], showScanPass, function (err) {
+        var aborted = err && (err.name === 'AbortError' || err.name === 'TimeoutError');
+        showScanRetry(aborted ? '門口系統沒有回應，請再掃一次' : '請再掃一次');
+      });
     }
 
     function stopTracks() {
@@ -567,8 +613,8 @@
       }
       fromDetector().catch(fromHtml5).then(function (text) {
         handlePayload(text, true);
-      }).catch(function (err) {
-        onFail(err || '無法解讀 QR');
+      }).catch(function () {
+        showScanRetry('這張相片沒有 QR，請再拍');
       });
     }
 
