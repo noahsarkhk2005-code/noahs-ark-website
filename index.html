@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Noah's Ark | 挪亞方舟</title>
-  <meta name="description" content="Noah's Ark - Hong Kong Band Culture Platform. Noah's Ark X Protoss 20th Anniversary — 05/12/2026 19:00 HKT (晚上 7 點) MOM Livehouse Hong Kong. Instagram @noahs_ark_hk · YouTube @noahsark_2005" />
-  <link rel="preload" as="image" href="assets/protoss-poster.webp?v=20260924-poster3" type="image/webp" />
+  <title>挪亞方舟 2.5 | Noah's Ark</title>
+  <meta name="description" content="挪亞方舟 2.5. 2027-01-09 · 星期六 · 17:30 準時開始. ICON MUSIC，鑽石山／新蒲崗，四美街 23 至 25 號利森工業中心一樓. ARKM, Putrescent Carcass, Amnesia, Reverse The Skies, Eclipsion, Searchlight." />
+  <link rel="preload" as="image" href="assets/noahs-ark-2-5-poster.jpg" type="image/jpeg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;700;900&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet" />
@@ -72,9 +72,9 @@
     .open-hero{
       position:relative;
       width:100%;
-      /* Fill one screen; content pinned to bottom */
-      min-height:100svh;
-      max-height:100svh;
+      /* Fill the screen under the sticky nav; content pinned to the bottom */
+      min-height:calc(100svh - 4.25rem);
+      max-height:calc(100svh - 4.25rem);
       display:flex;
       flex-direction:column;
       justify-content:flex-end;
@@ -95,7 +95,7 @@
     }
     .open-hero__content{
       position:relative; z-index:2;
-      padding: 5.5rem 1.1rem 1rem;
+      padding: 1.25rem 1.1rem .7rem;
       text-align:center;
       max-width:28rem;
       margin:0 auto;
@@ -125,7 +125,7 @@
       display:flex; flex-wrap:wrap; justify-content:center; gap:.55rem 0.85rem;
       font-size: clamp(1.45rem, 5.5vw, 2.4rem);
       font-weight:900; line-height:1; letter-spacing:.02em;
-      margin:.35rem auto .9rem; max-width:100%;
+      margin:.2rem auto .45rem; max-width:100%;
     }
     .hf-countdown__unit{ display:flex; flex-direction:column; align-items:center; min-width:3rem; }
     .hf-countdown__num{ font-variant-numeric: tabular-nums; color:#fff; }
@@ -145,12 +145,12 @@
       margin:.35rem auto .9rem; color:#fff;
     }
     .cta-row{
-      display:flex; flex-direction:column; align-items:stretch; gap:.65rem;
+      display:flex; flex-direction:column; align-items:stretch; gap:.4rem;
       width:100%; max-width:18rem; margin:0 auto;
     }
     .cta-primary{
       display:inline-flex; align-items:center; justify-content:center;
-      padding: .95rem 1.4rem;
+      padding: .72rem 1.4rem;
       background:#b91c1c; color:#fff; font-weight:800; font-size:.95rem;
       border-radius:.65rem; letter-spacing:.04em;
       box-shadow:0 12px 36px rgba(127,29,29,.45);
@@ -326,7 +326,9 @@
   </style>
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png" />
   <link rel="apple-touch-icon" href="assets/favicon-512.png" />
-  <meta property="og:image" content="https://noahsarkhk2005.netlify.app/assets/og-image.jpg" />
+  <meta property="og:title" content="挪亞方舟 2.5" />
+  <meta property="og:description" content="挪亞方舟 2.5. 2027-01-09 · 星期六 · 17:30 準時開始. ICON MUSIC，鑽石山／新蒲崗，四美街 23 至 25 號利森工業中心一樓." />
+  <meta property="og:image" content="https://noahsarkhk2005.netlify.app/assets/noahs-ark-2-5-poster.jpg" />
 </head>
 <body class="bg-metal-950 text-zinc-200 min-h-screen">
 
@@ -359,7 +361,7 @@
           <span class="lang-zh">EN</span><span class="lang-en lang-hidden">中文</span>
         </button>
       </div>
-      <nav class="site-nav__quick" aria-label="Current event"><a class="site-nav__quick-title" href="/tickets" title="Noah's Ark X Protoss 20th Anniversary"><span class="site-nav__quick-full">Noah's Ark X Protoss 20th Anniversary</span><span class="site-nav__quick-short" aria-hidden="true">Noah's Ark × Protoss</span></a></nav>
+      <nav class="site-nav__quick" aria-label="Noah's Ark 2.5"><a class="site-nav__quick-title" href="/tickets-noahs-ark-2-5" title="挪亞方舟 2.5｜Member Tickets"><span class="site-nav__quick-full"><span class="lang-zh">挪亞方舟 2.5</span><span class="lang-en lang-hidden">Noah's Ark 2.5</span></span><span class="site-nav__quick-short" aria-hidden="true"><span class="lang-zh">2.5 會員飛</span><span class="lang-en lang-hidden">2.5 Tickets</span></span></a></nav>
 
       <div class="site-nav__mobile-actions">
         <button type="button" onclick="toggleLang()" class="px-2.5 py-1 border border-zinc-700 rounded text-xs hover:border-red-600 transition" aria-label="Language">
@@ -392,18 +394,19 @@
   </nav>
 
   <!-- 1. Opening screen -->
-  <section class="story-screen story-screen--hero" id="open" aria-label="Opening">
+  <section class="story-screen story-screen--hero" id="open" aria-label="挪亞方舟 2.5">
     <div class="open-hero">
       <div class="open-hero__bg" aria-hidden="true">
-        <picture>
-          <source srcset="assets/protoss-poster.webp?v=20260924-poster3" type="image/webp" />
-          <img src="assets/protoss-poster.jpg?v=20260924-poster3" alt="" width="896" height="1344" fetchpriority="high" decoding="async" />
-        </picture>
+        <img src="assets/noahs-ark-2-5-poster.jpg" alt="" width="850" height="1062" fetchpriority="high" decoding="async" />
       </div>
       <div class="open-hero__shade" aria-hidden="true"></div>
       <div class="open-hero__content fade-in">
-        <p class="story-kicker">HONG KONG LIVE</p>
-        <div id="event-countdown" data-target="2026-12-05T19:00:00+08:00" aria-live="polite">
+        <p class="story-kicker"><span class="lang-zh">會員飛／MEMBER</span><span class="lang-en lang-hidden">MEMBER TICKETS</span></p>
+        <h1 class="story-title" style="letter-spacing:.04em;margin-bottom:.2rem">
+          <span class="lang-zh">挪亞方舟 2.5</span>
+          <span class="lang-en lang-hidden">Noah's Ark 2.5</span>
+        </h1>
+        <div id="event-countdown" data-target="2027-01-09T17:30:00+08:00" aria-live="polite">
           <span class="hf-countdown" data-cd-units>
             <span class="hf-countdown__unit"><span class="hf-countdown__num" data-cd="d">--</span><span class="hf-countdown__label"><span class="lang-zh">天</span><span class="lang-en lang-hidden">Days</span></span></span>
             <span class="hf-countdown__sep" aria-hidden="true">:</span>
@@ -418,15 +421,18 @@
             <span class="lang-en lang-hidden">Today · Live</span>
           </span>
         </div>
-        <p class="open-date">12.05 · MOM</p>
         <p class="open-time">
-          <span class="lang-zh">晚上 7 點 · 19:00 HKT</span>
-          <span class="lang-en lang-hidden">7:00 PM · 19:00 HKT</span>
+          <span class="lang-zh">2027-01-09 · 星期六 · 17:30 準時開始</span>
+          <span class="lang-en lang-hidden">Saturday 9 January 2027 · 17:30 HKT</span>
         </p>
-        <p class="open-venue">Protoss 20th · MOM Livehouse</p>
+        <p class="open-venue">ICON MUSIC</p>
+        <p class="story-sub" style="margin-bottom:.45rem;color:#e4e4e7;font-size:.78rem">
+          <span class="lang-zh">鑽石山／新蒲崗，四美街 23 至 25 號利森工業中心一樓</span>
+          <span class="lang-en lang-hidden">1/F, Lee Sun Industrial Building, 23–25 Sze Mei Street, Diamond Hill / San Po Kong</span>
+        </p>
         <div class="cta-row">
-          <a class="cta-primary" href="/tickets"><span class="lang-zh">購票</span><span class="lang-en lang-hidden">Buy tickets</span></a>
-          <a class="cta-ghost" href="#why"><span class="lang-zh">睇詳情</span><span class="lang-en lang-hidden">Details</span></a>
+          <a class="cta-primary" href="/tickets-noahs-ark-2-5"><span class="lang-zh">會員購票</span><span class="lang-en lang-hidden">Member tickets</span></a>
+          <a class="cta-ghost" href="#na25-tickets"><span class="lang-zh">睇詳情</span><span class="lang-en lang-hidden">Details</span></a>
         </div>
       </div>
 </div>
@@ -439,8 +445,8 @@
       <p class="story-kicker" style="margin-bottom:.35rem"><span class="lang-zh">會員飛／MEMBER</span><span class="lang-en lang-hidden">MEMBER TICKETS</span></p>
       <h2 class="story-title" style="margin-bottom:.35rem"><span class="lang-zh">挪亞方舟 2.5</span><span class="lang-en lang-hidden">Noah's Ark 2.5</span></h2>
       <p class="story-sub" style="margin-bottom:.35rem">
-        <span class="lang-zh">2027-01-09 · 星期六 · 下午 5:30（17:30）· <span style="white-space:nowrap">只限會員</span></span>
-        <span class="lang-en lang-hidden">Saturday 9 January 2027 · 5:30pm (17:30) · <span style="white-space:nowrap">members only</span></span>
+        <span class="lang-zh">2027-01-09 · 星期六 · 17:30 準時開始 · <span style="white-space:nowrap">只限會員</span></span>
+        <span class="lang-en lang-hidden">Saturday 9 January 2027 · 17:30 HKT · <span style="white-space:nowrap">members only</span></span>
       </p>
       <p class="story-sub" style="margin-bottom:.35rem">
         <span class="lang-zh">ICON MUSIC · 鑽石山／新蒲崗，四美街 23 至 25 號利森工業中心一樓</span>
@@ -549,7 +555,7 @@
     <p class="story-kicker"><span class="lang-zh">行動</span><span class="lang-en lang-hidden">Actions</span></p>
     <h2 class="story-title"><span class="lang-zh">即刻連結</span><span class="lang-en lang-hidden">Connect</span></h2>
     <div class="action-stack">
-      <a class="cta-primary" href="/tickets"><span class="lang-zh">購票</span><span class="lang-en lang-hidden">Buy tickets</span></a>
+      <a class="cta-primary" href="/tickets-noahs-ark-2-5"><span class="lang-zh">會員購票</span><span class="lang-en lang-hidden">Member tickets</span></a>
       <a class="cta-ghost" href="https://www.instagram.com/noahs_ark_hk/" target="_blank" rel="noopener">
         <span class="lang-zh">IG DM booking · @noahs_ark_hk</span>
         <span class="lang-en lang-hidden">IG DM booking · @noahs_ark_hk</span>
@@ -595,12 +601,11 @@
   <div class="sticky-bar" id="sticky-bar" hidden>
     <div>
       <div class="sticky-bar__cd" id="sticky-cd">--d --h --m</div>
-      <div class="sticky-bar__prices" id="sticky-prices"><span class="lang-zh">Metal $350 · 預售 $380</span><span class="lang-en lang-hidden">Metal $350 · Presale $380</span></div>
+      <div class="sticky-bar__prices" id="sticky-prices"><span class="lang-zh">舊會員 HK$140 · 新會員 HK$180</span><span class="lang-en lang-hidden">Old member HK$140 · New member HK$180</span></div>
     </div>
-    <a class="sticky-bar__btn" href="/tickets"><span class="lang-zh">購票</span><span class="lang-en lang-hidden">Tickets</span></a>
+    <a class="sticky-bar__btn" href="/tickets-noahs-ark-2-5"><span class="lang-zh">會員購票</span><span class="lang-en lang-hidden">Tickets</span></a>
   </div>
 
-  <script src="assets/ticket-sale.js?v=20261121-restore-350"></script>
   <script>
     let currentLang = 'zh';
     function toggleLang() {
@@ -612,10 +617,6 @@
         el.classList.toggle('lang-hidden', currentLang === 'zh');
       });
       document.documentElement.lang = currentLang === 'zh' ? 'zh-HK' : 'en';
-      if (window.NOAHS_TICKET_SALE) {
-        var prices = document.getElementById('sticky-prices');
-        if (prices) window.NOAHS_TICKET_SALE.applyStickyBar(prices, window.NOAHS_TICKET_SALE.getNow());
-      }
     }
     function toggleNav() {
       var nav = document.getElementById('site-nav');
@@ -702,7 +703,7 @@
 
   <script>
   (function () {
-    var TARGET_FALLBACK = '2026-12-05T19:00:00+08:00';
+    var TARGET_FALLBACK = '2027-01-09T17:30:00+08:00';
     function pad(n) { return String(n).padStart(2, '0'); }
     function parseTarget(el) {
       var raw = (el && el.getAttribute('data-target')) || TARGET_FALLBACK;
@@ -750,13 +751,6 @@
 
     var bar = document.getElementById('sticky-bar');
     var hero = document.getElementById('open');
-    var prices = document.getElementById('sticky-prices');
-    if (window.NOAHS_TICKET_SALE && prices) {
-      window.NOAHS_TICKET_SALE.applyStickyBar(prices);
-      window.NOAHS_TICKET_SALE.startWatching(function (ev) {
-        if (ev.phaseChanged) window.NOAHS_TICKET_SALE.applyStickyBar(prices);
-      });
-    }
     function onScroll() {
       if (!bar || !hero) return;
       var past = window.scrollY > (hero.offsetHeight * 0.72);
