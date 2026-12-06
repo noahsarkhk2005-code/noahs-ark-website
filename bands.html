@@ -3,18 +3,28 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>演出樂隊｜Bands · Protoss 20th</title>
-  <meta name="description" content="Noah's Ark X Protoss 20th 公開陣容：壓軸 Protoss（神族），演出 秋紅（Qiu Hong）、門生（Mun Sang）。2026-12-05 晚上 7 點（19:00 HKT）。" />
+  <title>演出樂隊｜Bands · 挪亞方舟 2.5</title>
+  <meta name="description" content="挪亞方舟 2.5. 2027-01-09 · 星期六 · 17:30 準時開始. ICON MUSIC。今場共有 6 隊演出樂隊：ARKM、Putrescent Carcass、Amnesia、Reverse The Skies、Eclipsion、Searchlight。" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;700;900&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="assets/style.css?v=20260924-bios-white2" />
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png" />
   <link rel="apple-touch-icon" href="assets/favicon-512.png" />
-  <meta property="og:title" content="演出樂隊｜Bands · Protoss 20th" />
-  <meta property="og:description" content="Noah's Ark X Protoss 20th public lineup: headliner Protoss (神族); supporting Qiu Hong (秋紅) and Mun Sang (門生). 5 Dec 2026, 7:00 PM (19:00 HKT)." />
+  <meta property="og:title" content="演出樂隊｜Bands · 挪亞方舟 2.5" />
+  <meta property="og:description" content="Noah's Ark 2.5. Saturday 9 January 2027 · 17:30 HKT. ICON MUSIC. Six bands: ARKM, Putrescent Carcass, Amnesia, Reverse The Skies, Eclipsion, Searchlight." />
   <meta property="og:image" content="https://noahsarkhk2005.netlify.app/assets/gallery-noah2-1.jpg" />
   <style>
+    .hf-countdown{
+      display:flex; flex-wrap:wrap; gap:.45rem .7rem;
+      font-size: clamp(1.35rem, 5vw, 2rem);
+      font-weight:900; line-height:1; margin:.35rem 0 .7rem;
+    }
+    .hf-countdown__unit{ display:flex; flex-direction:column; align-items:center; min-width:2.6rem; }
+    .hf-countdown__num{ font-variant-numeric: tabular-nums; color:#fff; }
+    .hf-countdown__label{ margin-top:.25rem; font-size:.55rem; font-weight:700; letter-spacing:.18em; text-transform:uppercase; color:#a1a1aa; }
+    .hf-countdown__sep{ align-self:flex-start; padding-top:.1em; color:#52525b; font-weight:700; }
+    .hf-countdown-status{ font-size:1.35rem; font-weight:900; margin:.35rem 0 .7rem; color:#fff; }
     .band-hero{ padding:1.25rem 0 1rem; }
     .band-hero__kicker{ color:#ef4444; font-size:.7rem; letter-spacing:.28em; font-weight:800; margin-bottom:.4rem; }
     .band-hero h1{ font-size:1.55rem; font-weight:900; line-height:1.2; margin:0 0 .4rem; color:#fff; }
@@ -128,7 +138,7 @@
           <span class="lang-zh">EN</span><span class="lang-en lang-hidden">中文</span>
         </button>
       </div>
-      <nav class="site-nav__quick" aria-label="Current event"><a class="site-nav__quick-title" href="/tickets" title="Noah's Ark X Protoss 20th Anniversary"><span class="site-nav__quick-full">Noah's Ark X Protoss 20th Anniversary</span><span class="site-nav__quick-short" aria-hidden="true">Noah's Ark × Protoss</span></a></nav>
+      <nav class="site-nav__quick" aria-label="Noah's Ark 2.5"><a class="site-nav__quick-title" href="/tickets-noahs-ark-2-5" title="挪亞方舟 2.5｜Member Tickets"><span class="site-nav__quick-full"><span class="lang-zh">挪亞方舟 2.5</span><span class="lang-en lang-hidden">Noah's Ark 2.5</span></span><span class="site-nav__quick-short" aria-hidden="true"><span class="lang-zh">2.5 會員飛</span><span class="lang-en lang-hidden">2.5 Tickets</span></span></a></nav>
 
       <div class="site-nav__mobile-actions">
         <button type="button" onclick="toggleLang()" class="px-2.5 py-1 border border-zinc-700 rounded text-xs hover:border-red-600 transition" aria-label="Language">
@@ -154,11 +164,27 @@
   <main class="max-w-5xl mx-auto px-4 pb-10">
     <header class="band-hero">
       <p class="band-hero__kicker"><span class="lang-zh">演出樂隊</span><span class="lang-en lang-hidden">BANDS</span></p>
-      <h1><span class="lang-zh">演出樂隊</span><span class="lang-en lang-hidden">Bands</span></h1>
+      <h1><span class="lang-zh">挪亞方舟 2.5</span><span class="lang-en lang-hidden">Noah's Ark 2.5</span></h1>
+      <div id="event-countdown" data-target="2027-01-09T17:30:00+08:00" aria-live="polite">
+        <span class="hf-countdown" data-cd-units>
+          <span class="hf-countdown__unit"><span class="hf-countdown__num" data-cd="d">--</span><span class="hf-countdown__label"><span class="lang-zh">天</span><span class="lang-en lang-hidden">Days</span></span></span>
+          <span class="hf-countdown__sep" aria-hidden="true">:</span>
+          <span class="hf-countdown__unit"><span class="hf-countdown__num" data-cd="h">--</span><span class="hf-countdown__label"><span class="lang-zh">時</span><span class="lang-en lang-hidden">Hrs</span></span></span>
+          <span class="hf-countdown__sep" aria-hidden="true">:</span>
+          <span class="hf-countdown__unit"><span class="hf-countdown__num" data-cd="m">--</span><span class="hf-countdown__label"><span class="lang-zh">分</span><span class="lang-en lang-hidden">Min</span></span></span>
+          <span class="hf-countdown__sep" aria-hidden="true">:</span>
+          <span class="hf-countdown__unit"><span class="hf-countdown__num" data-cd="s">--</span><span class="hf-countdown__label"><span class="lang-zh">秒</span><span class="lang-en lang-hidden">Sec</span></span></span>
+        </span>
+        <span class="hf-countdown-status" data-cd-status hidden>
+          <span class="lang-zh">今日 · 進行中</span>
+          <span class="lang-en lang-hidden">Today · Live</span>
+        </span>
+      </div>
       <p class="band-hero__sub">
-        <span class="lang-zh">Noah's Ark X Protoss 20th 公開陣容。2026-12-05 晚上 7 點（19:00 HKT）· MOM Livehouse。壓軸 Protoss（神族）；演出 秋紅（Qiu Hong）、門生（Mun Sang）。</span>
-        <span class="lang-en lang-hidden">Noah's Ark X Protoss 20th public lineup. 5 Dec 2026, 7:00 PM (19:00 HKT) · MOM Livehouse. Headliner Protoss (神族); supporting Qiu Hong (秋紅) and Mun Sang (門生).</span>
+        <span class="lang-zh">2027-01-09 · 星期六 · 17:30 準時開始 · ICON MUSIC · 鑽石山／新蒲崗，四美街 23 至 25 號利森工業中心一樓。今場共有 6 隊演出樂隊：ARKM、Putrescent Carcass、Amnesia、Reverse The Skies、Eclipsion、Searchlight。</span>
+        <span class="lang-en lang-hidden">Saturday 9 January 2027 · 17:30 HKT · ICON MUSIC · 1/F, Lee Sun Industrial Building, 23–25 Sze Mei Street, Diamond Hill / San Po Kong. Six bands: ARKM, Putrescent Carcass, Amnesia, Reverse The Skies, Eclipsion, Searchlight.</span>
       </p>
+      <p style="margin:.2rem 0 0"><a href="/tickets-noahs-ark-2-5" class="text-sm text-red-500 hover:text-red-400 font-semibold"><span class="lang-zh">會員購票 →</span><span class="lang-en lang-hidden">Member tickets →</span></a></p>
     </header>
 
     <section aria-labelledby="protoss-lineup-heading" style="margin-bottom:2.25rem">
@@ -167,10 +193,6 @@
           <span class="lang-zh">2026-12-05 · Protoss 20th</span>
           <span class="lang-en lang-hidden">5 Dec 2026 · Protoss 20th</span>
         </h2>
-        <a href="/tickets" style="font-size:.75rem;font-weight:700;color:#a1a1aa">
-          <span class="lang-zh">購票 →</span>
-          <span class="lang-en lang-hidden">Tickets →</span>
-        </a>
       </div>
       <p style="color:#71717a;font-size:.8rem;margin:0 0 .85rem;line-height:1.5">
         <span class="lang-zh">晚上 7 點（19:00 HKT）。神族有簡介同現場相；秋紅、門生為本場演出樂隊。</span>
@@ -219,9 +241,9 @@
 
 
     <p class="text-center">
-      <a href="/tickets" class="text-sm text-red-500 hover:text-red-400 font-semibold">
-        <span class="lang-zh">購票 →</span>
-        <span class="lang-en lang-hidden">Tickets →</span>
+      <a href="/tickets-noahs-ark-2-5" class="text-sm text-red-500 hover:text-red-400 font-semibold">
+        <span class="lang-zh">會員購票 →</span>
+        <span class="lang-en lang-hidden">Member tickets →</span>
       </a>
       <span class="text-zinc-700 mx-2">·</span>
       <a href="/videos" class="text-sm text-zinc-500 hover:text-red-400 font-semibold">
@@ -240,6 +262,40 @@
     </div>
   </footer>
   <script>
+    (function () {
+      var TARGET_FALLBACK = '2027-01-09T17:30:00+08:00';
+      function pad(n) { return String(n).padStart(2, '0'); }
+      function parts(ms) {
+        var s = Math.max(0, Math.floor(ms / 1000));
+        var d = Math.floor(s / 86400); s %= 86400;
+        var h = Math.floor(s / 3600); s %= 3600;
+        var m = Math.floor(s / 60); s %= 60;
+        return { d: String(d), h: pad(h), m: pad(m), s: pad(s) };
+      }
+      function tick() {
+        var root = document.getElementById('event-countdown');
+        if (!root) return;
+        var units = root.querySelector('[data-cd-units]');
+        var status = root.querySelector('[data-cd-status]');
+        var target = Date.parse(root.getAttribute('data-target') || TARGET_FALLBACK);
+        if (isNaN(target)) target = Date.parse(TARGET_FALLBACK);
+        var diff = target - Date.now();
+        if (diff <= 0) {
+          if (units) units.hidden = true;
+          if (status) status.hidden = false;
+          return;
+        }
+        if (units) units.hidden = false;
+        if (status) status.hidden = true;
+        var map = parts(diff);
+        root.querySelectorAll('[data-cd]').forEach(function (node) {
+          var k = node.getAttribute('data-cd');
+          if (map[k] != null) node.textContent = map[k];
+        });
+      }
+      tick();
+      setInterval(tick, 1000);
+    })();
     let currentLang = 'zh';
     function toggleLang() {
       currentLang = currentLang === 'zh' ? 'en' : 'zh';

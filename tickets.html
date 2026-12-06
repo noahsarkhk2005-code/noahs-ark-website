@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Noah's Ark X Protoss 20th Anniversary | 挪亞方舟 購票</title>
-  <meta name="description" content="Buy tickets for Noah's Ark X Protoss 20th Anniversary — 05/12/2026 19:00 HKT (晚上 7 點), MOM Livehouse Hong Kong." />
+  <title>挪亞方舟 2.5｜Member Tickets</title>
+  <meta name="description" content="挪亞方舟 2.5｜Member Tickets. 2027-01-09 · 星期六 · 17:30 準時開始. ICON MUSIC，鑽石山／新蒲崗，四美街 23 至 25 號利森工業中心一樓. ARKM, Putrescent Carcass, Amnesia, Reverse The Skies, Eclipsion, Searchlight." />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;700;900&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet" />
@@ -172,99 +172,42 @@
   </style>
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png" />
   <link rel="apple-touch-icon" href="assets/favicon-512.png" />
-  <meta property="og:image" content="https://noahsarkhk2005.netlify.app/assets/protoss-poster.jpg?v=20260924-poster3" />
+  <meta property="og:title" content="挪亞方舟 2.5｜Member Tickets" />
+  <meta property="og:description" content="挪亞方舟 2.5｜Member Tickets. 2027-01-09 · 星期六 · 17:30 準時開始. ICON MUSIC，鑽石山／新蒲崗，四美街 23 至 25 號利森工業中心一樓." />
+  <meta property="og:image" content="https://noahsarkhk2005.netlify.app/assets/noahs-ark-2-5-poster.jpg" />
+  <style>
+    .hf-countdown{
+      display:flex; flex-wrap:wrap; justify-content:center; gap:.55rem .85rem;
+      font-size: clamp(1.45rem, 5.5vw, 2.4rem);
+      font-weight:900; line-height:1; letter-spacing:.02em;
+      margin:.55rem auto .75rem; max-width:100%;
+    }
+    .hf-countdown__unit{ display:flex; flex-direction:column; align-items:center; min-width:3rem; }
+    .hf-countdown__num{ font-variant-numeric: tabular-nums; color:#fff; }
+    .hf-countdown__label{
+      margin-top:.3rem; font-size:.58rem; font-weight:700; letter-spacing:.22em;
+      text-transform:uppercase; color:#a1a1aa;
+    }
+    .hf-countdown__sep{ align-self:flex-start; padding-top:.15em; color:#52525b; font-weight:700; font-size:.85em; }
+    .hf-countdown-status{
+      font-size: clamp(1.35rem, 5vw, 2.2rem);
+      font-weight:900; letter-spacing:.04em; text-transform:uppercase;
+      margin:.55rem auto .75rem; color:#fff;
+    }
+    @media (max-width:420px){
+      .hf-countdown{ gap:.35rem .45rem; }
+      .hf-countdown__unit{ min-width:2.55rem; }
+      .hf-countdown__sep{ display:none; }
+    }
+  </style>
 </head>
 <body class="bg-metal-950 text-zinc-200 min-h-screen">
 
-    <!-- Original Protoss 20 clip as looping background (unedited) -->
-  <div class="site-bg site-bg--video tickets-art-bg" aria-hidden="true">
-    <video
-      class="tickets-art-bg__video"
-      autoplay
-      muted
-      loop
-      playsinline
-      webkit-playsinline
-      disablepictureinpicture
-      disableremoteplayback
-      controlslist="nodownload nofullscreen noremoteplayback"
-      tabindex="-1"
-      preload="auto"
-      poster="assets/tickets-bg-20-poster.jpg"
-    >
-      <source src="assets/tickets-bg-20.mp4" type="video/mp4" />
-    </video>
+  <div class="site-bg" aria-hidden="true">
+    <div class="site-bg__glow"></div>
+    <div class="site-bg__grain"></div>
+    <div class="site-bg__vignette"></div>
   </div>
-  <style>
-    .tickets-art-bg{
-      background-color:#050203;
-      background-image:url("assets/tickets-bg-20-poster.jpg");
-      background-size:cover;
-      background-position:center center;
-    }
-    .tickets-art-bg__video{
-      position:absolute;
-      inset:0;
-      width:100%;
-      height:100%;
-      object-fit:cover;
-      object-position:center center;
-      pointer-events:none;
-      transition:opacity .3s ease;
-    }
-    /* iOS/Safari: never show the native start-playback (grey ▶) overlay on the
-       decorative background when autoplay is blocked (e.g. Low Power Mode). */
-    .tickets-art-bg__video::-webkit-media-controls,
-    .tickets-art-bg__video::-webkit-media-controls-panel,
-    .tickets-art-bg__video::-webkit-media-controls-overlay-play-button,
-    .tickets-art-bg__video::-webkit-media-controls-start-playback-button,
-    .tickets-art-bg__video::-webkit-media-controls-play-button{
-      display:none !important;
-      -webkit-appearance:none;
-      opacity:0 !important;
-    }
-    /* Autoplay refused → hide video; wrapper's poster background shows instead. */
-    .tickets-art-bg__video.is-blocked{ opacity:0; }
-    .tickets-art-bg::after{
-      content:"";
-      position:absolute;
-      inset:0;
-      z-index:1;
-      pointer-events:none;
-      background:
-        linear-gradient(180deg,rgba(0,0,0,.50) 0%,rgba(0,0,0,.32) 40%,rgba(0,0,0,.68) 100%),
-        radial-gradient(ellipse 80% 70% at 50% 40%,rgba(80,8,8,.16) 0%,transparent 70%);
-    }
-    @media (prefers-reduced-motion: reduce){
-      .tickets-art-bg__video{ display:none; }
-    }
-  </style>
-  <script>
-    /* Background clip: if the browser refuses autoplay (iOS Low Power Mode etc.)
-       hide the <video> so no native ▶ overlay shows; the poster background stays.
-       Retry once on the first tap. */
-    (function () {
-      var v = document.querySelector('.tickets-art-bg__video');
-      if (!v) return;
-      v.muted = true; v.defaultMuted = true; v.controls = false;
-      function blocked() { v.classList.add('is-blocked'); }
-      v.addEventListener('playing', function () { v.classList.remove('is-blocked'); });
-      function tryPlay() {
-        var p;
-        try { p = v.play(); } catch (e) { blocked(); return; }
-        if (p && typeof p.catch === 'function') {
-          p.catch(function (err) { if (!err || err.name !== 'AbortError') blocked(); });
-        }
-      }
-      v.addEventListener('canplay', function () {
-        setTimeout(function () { if (v.paused) blocked(); }, 900);
-      }, { once: true });
-      tryPlay();
-      function retry() { if (v.paused) tryPlay(); }
-      document.addEventListener('touchstart', retry, { once: true, passive: true });
-      document.addEventListener('pointerdown', retry, { once: true, passive: true });
-    })();
-  </script>
 
   <div class="site-content">
   <nav class="site-nav" id="site-nav">
@@ -291,7 +234,7 @@
           <span class="lang-zh">EN</span><span class="lang-en lang-hidden">中文</span>
         </button>
       </div>
-      <nav class="site-nav__quick" aria-label="Current event"><a class="site-nav__quick-title" href="tickets.html" title="Noah's Ark X Protoss 20th Anniversary"><span class="site-nav__quick-full">Noah's Ark X Protoss 20th Anniversary</span><span class="site-nav__quick-short" aria-hidden="true">Noah's Ark × Protoss</span></a></nav>
+      <nav class="site-nav__quick" aria-label="Noah's Ark 2.5"><a class="site-nav__quick-title" href="/tickets-noahs-ark-2-5" title="挪亞方舟 2.5｜Member Tickets"><span class="site-nav__quick-full"><span class="lang-zh">挪亞方舟 2.5</span><span class="lang-en lang-hidden">Noah's Ark 2.5</span></span><span class="site-nav__quick-short" aria-hidden="true"><span class="lang-zh">2.5 會員飛</span><span class="lang-en lang-hidden">2.5 Tickets</span></span></a></nav>
 
       <div class="site-nav__mobile-actions">
         <button type="button" onclick="toggleLang()" class="px-2.5 py-1 border border-zinc-700 rounded text-xs hover:border-red-600 transition" aria-label="Language">
@@ -321,85 +264,55 @@
 
   <main class="max-w-3xl mx-auto px-4 py-10">
     <div class="mb-8 text-center">
-      <div class="event-logo">
-        <img src="assets/protoss-wordmark.png?v=20260921-white" alt="PROTOSS" width="1360" height="686" class="event-logo__word" decoding="async" />
-        <img src="assets/protoss-20th.png?v=20260921-white" alt="20th Anniversary" width="859" height="770" class="event-logo__anniv" decoding="async" />
+      <p class="text-red-600 text-xs tracking-[0.3em] font-bold mb-2"><span class="lang-zh">會員飛／MEMBER</span><span class="lang-en lang-hidden">MEMBER TICKETS</span></p>
+      <h1 class="text-3xl md:text-4xl font-black mb-2"><span class="lang-zh">挪亞方舟 2.5</span><span class="lang-en lang-hidden">Noah's Ark 2.5</span></h1>
+      <div id="event-countdown" data-target="2027-01-09T17:30:00+08:00" aria-live="polite">
+        <span class="hf-countdown" data-cd-units>
+          <span class="hf-countdown__unit"><span class="hf-countdown__num" data-cd="d">--</span><span class="hf-countdown__label"><span class="lang-zh">天</span><span class="lang-en lang-hidden">Days</span></span></span>
+          <span class="hf-countdown__sep" aria-hidden="true">:</span>
+          <span class="hf-countdown__unit"><span class="hf-countdown__num" data-cd="h">--</span><span class="hf-countdown__label"><span class="lang-zh">時</span><span class="lang-en lang-hidden">Hrs</span></span></span>
+          <span class="hf-countdown__sep" aria-hidden="true">:</span>
+          <span class="hf-countdown__unit"><span class="hf-countdown__num" data-cd="m">--</span><span class="hf-countdown__label"><span class="lang-zh">分</span><span class="lang-en lang-hidden">Min</span></span></span>
+          <span class="hf-countdown__sep" aria-hidden="true">:</span>
+          <span class="hf-countdown__unit"><span class="hf-countdown__num" data-cd="s">--</span><span class="hf-countdown__label"><span class="lang-zh">秒</span><span class="lang-en lang-hidden">Sec</span></span></span>
+        </span>
+        <span class="hf-countdown-status" data-cd-status hidden>
+          <span class="lang-zh">今日 · 進行中</span>
+          <span class="lang-en lang-hidden">Today · Live</span>
+        </span>
       </div>
-      <p class="text-red-600 text-xs tracking-[0.3em] font-bold mb-2">TICKETS · 購票</p>
-      <h1 class="text-3xl md:text-4xl font-black mb-2">Noah's Ark X Protoss 20th Anniversary</h1>
       <p class="text-zinc-300 text-sm mb-1">
-        <span class="lang-zh">05/12/2026 · 晚上 7 點（19:00 HKT）· MOM Livehouse Hong Kong</span>
-        <span class="lang-en lang-hidden">05/12/2026 · 7:00 PM (19:00 HKT) · MOM Livehouse Hong Kong</span>
+        <span class="lang-zh">2027-01-09 · 星期六 · 17:30 準時開始</span>
+        <span class="lang-en lang-hidden">Saturday 9 January 2027 · 17:30 HKT</span>
+      </p>
+      <p class="text-white font-bold mt-3">ICON MUSIC</p>
+      <p class="text-zinc-300 text-sm mb-4">
+        <span class="lang-zh">鑽石山／新蒲崗，四美街 23 至 25 號利森工業中心一樓</span>
+        <span class="lang-en lang-hidden">1/F, Lee Sun Industrial Building, 23–25 Sze Mei Street, Diamond Hill / San Po Kong</span>
+      </p>
+      <img src="assets/noahs-ark-2-5-poster.jpg" alt="挪亞方舟 2.5 海報｜Noah's Ark 2.5 poster" width="850" height="1062" decoding="async" class="mx-auto mb-4" style="width:min(100%,22rem);height:auto;border-radius:.85rem" />
+      <p class="text-zinc-300 text-sm mb-1">
+        <span class="lang-zh">今場共有 6 隊演出樂隊</span>
+        <span class="lang-en lang-hidden">Six bands on the bill</span>
+      </p>
+      <p class="text-white font-bold text-sm">ARKM · Putrescent Carcass · Amnesia · Reverse The Skies · Eclipsion · Searchlight</p>
+      <p class="text-zinc-400 text-sm mt-3">
+        <span class="lang-zh">舊會員 HK$140 · 新會員 HK$180</span>
+        <span class="lang-en lang-hidden">Old member HK$140 · New member HK$180</span>
       </p>
     </div>
 
-    <div class="ticket-pick" id="ticket-pick">
-      <p class="ticket-pick__heading">
-        <span class="lang-zh">本場</span><span class="lang-en lang-hidden">This Show</span>
-      </p>
-      <p class="ticket-pick__hint">
-        <span class="lang-zh">撳選票種 → 自動選 1 張並跳到訂單表單</span>
-        <span class="lang-en lang-hidden">Tap to select → sets qty 1 and jumps to the order form</span>
-      </p>
-      <p class="ticket-pick__member-note">
-        <span class="lang-zh"><span class="ticket-pick__note-line">會員價 $350 只限持 <span class="ticket-pick__nw">Metal Pass</span> 嘅舊會員，整個活動限用一次。</span><span class="ticket-pick__note-line">其他人請揀預售。</span></span>
-        <span class="lang-en lang-hidden"><span class="ticket-pick__note-line">Member price $350 is for existing <span class="ticket-pick__nw">Metal Pass</span> holders only, once per event.</span> <span class="ticket-pick__note-line">Everyone else: Presale.</span></span>
-      </p>
-
-      <div class="ticket-pick__rail" role="listbox" aria-label="Ticket types">
-        <button type="button" class="ticket-pick__card" role="option" aria-selected="false"
-          data-ticket="metal" data-qty-param="qty_metal"
-          aria-label="Metal Pass 會員 Member HK$350">
-          <div class="ticket-pick__label">
-            <span class="lang-zh">METAL</span><span class="lang-en lang-hidden">METAL</span>
-          </div>
-          <div class="ticket-pick__name">
-            <span class="lang-zh">Metal Pass 會員 Member</span><span class="lang-en lang-hidden">Metal Pass Member</span>
-          </div>
-          <div class="ticket-pick__foot">
-            <div class="ticket-pick__amt"><span>HK$</span>350</div>
-          </div>
-          <div class="ticket-pick__status" hidden></div>
-        </button>
-        <button type="button" class="ticket-pick__card" role="option" aria-selected="false"
-          data-ticket="earlybird" data-qty-param="qty_earlybird"
-          aria-label="預售 Presale HK$380">
-          <div class="ticket-pick__label">
-            <span class="lang-zh">預售</span><span class="lang-en lang-hidden">Presale</span>
-          </div>
-          <div class="ticket-pick__name">
-            <span class="lang-zh">預售 Presale</span><span class="lang-en lang-hidden">Presale</span>
-          </div>
-          <div class="ticket-pick__foot">
-            <div class="ticket-pick__amt"><span>HK$</span>380</div>
-          </div>
-          <div class="ticket-pick__status" hidden></div>
-        </button>
-      </div>
-    </div>
-
-    <div class="bg-zinc-900/80 border border-zinc-700 rounded-xl p-5 mb-6 text-sm space-y-2">
-      <p class="text-zinc-400">
-        <span class="lang-zh">請使用 FPS 或 PayMe 付款後，於表單上傳付款截圖。我們會人手審核並發送確認與電子票。</span>
-        <span class="lang-en lang-hidden">Please pay via FPS or PayMe, then upload the payment screenshot. We will manually verify and send confirmation + e-ticket.</span>
-      </p>
-    </div>
-
-    <p class="tickets-submit-note">
-      <span class="lang-zh">提交後我哋會人手核對付款，核對後會 email 電子飛俾你（通常當日內寄出，請睇埋垃圾郵件）。</span>
-      <span class="lang-en lang-hidden">After you submit, we check your payment by hand and email your e-ticket, usually the same day (check spam).</span>
-    </p>
     <div id="order-form" class="bg-zinc-900/40 border border-zinc-800 rounded-2xl p-2 md:p-4">
       <iframe
         id="tally-embed"
-        data-tally-src="https://tally.so/embed/J9b2zY?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1"
+        data-tally-src="https://tally.so/embed/o9edpe?alignLeft=1&amp;hideTitle=1&amp;transparentBackground=1&amp;dynamicHeight=1"
         loading="lazy"
         width="100%"
-        height="820"
+        height="1100"
         frameborder="0"
         marginheight="0"
         marginwidth="0"
-        title="Noah's Ark X Protoss 20th Anniversary Tickets">
+        title="挪亞方舟 2.5｜Member Tickets">
       </iframe>
     </div>
 
@@ -414,7 +327,6 @@
     <p class="mb-1">© 2026 挪亞方舟文化傳播有限公司 / Noah's Ark Culture Communication Company Limited</p>
   </footer>
 
-  <script src="assets/ticket-sale.js?v=20261121-restore-350"></script>
   <script src="https://tally.so/widgets/embed.js"></script>
   <script>
     if (typeof Tally !== 'undefined') {
@@ -426,9 +338,43 @@
     }
 
     (function () {
-      /* Prefill: selected card → one qty_*=1 (IT狗 hidden fields + Default answer).
-         Live names: qty_metal (Metal Pass HK$350), qty_earlybird (預售 / Presale HK$380).
-         Last Call qty_metal_lastcall is not offered. */
+      var TARGET_FALLBACK = '2027-01-09T17:30:00+08:00';
+      function pad(n) { return String(n).padStart(2, '0'); }
+      function parts(ms) {
+        var s = Math.max(0, Math.floor(ms / 1000));
+        var d = Math.floor(s / 86400); s %= 86400;
+        var h = Math.floor(s / 3600); s %= 3600;
+        var m = Math.floor(s / 60); s %= 60;
+        return { d: d, h: h, m: m, s: s };
+      }
+      function tick() {
+        var root = document.getElementById('event-countdown');
+        if (!root) return;
+        var units = root.querySelector('[data-cd-units]');
+        var status = root.querySelector('[data-cd-status]');
+        var raw = root.getAttribute('data-target') || TARGET_FALLBACK;
+        var target = Date.parse(raw);
+        if (isNaN(target)) target = Date.parse(TARGET_FALLBACK);
+        var diff = target - Date.now();
+        if (diff <= 0) {
+          if (units) units.hidden = true;
+          if (status) status.hidden = false;
+          return;
+        }
+        if (units) units.hidden = false;
+        if (status) status.hidden = true;
+        var p = parts(diff);
+        var map = { d: String(p.d), h: pad(p.h), m: pad(p.m), s: pad(p.s) };
+        root.querySelectorAll('[data-cd]').forEach(function (node) {
+          var k = node.getAttribute('data-cd');
+          if (map[k] != null) node.textContent = map[k];
+        });
+      }
+      tick();
+      setInterval(tick, 1000);
+    })();
+
+    (function () {
       var sale = window.NOAHS_TICKET_SALE;
       var cards = Array.prototype.slice.call(document.querySelectorAll('.ticket-pick__card'));
       var iframe = document.getElementById('tally-embed');

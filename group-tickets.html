@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>團體優惠已結束 | Group tickets closed · Noah's Ark X Protoss 20th</title>
-  <meta name="description" content="團體優惠已經結束。單張門票請到購票頁。The group-ticket offer has closed. Single tickets are on the tickets page." />
+  <title>團體優惠已結束 | Group tickets closed · 挪亞方舟 2.5</title>
+  <meta name="description" content="團體優惠已經結束。挪亞方舟 2.5 · 2027-01-09 · 星期六 · 17:30 準時開始 · ICON MUSIC。" />
   <meta name="robots" content="noindex, follow" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -33,10 +33,20 @@
       font-weight:800; text-decoration:none;
     }
     .group-closed__cta:hover, .group-closed__cta:focus-visible{ background:#dc2626; }
+    .hf-countdown{
+      display:flex; flex-wrap:wrap; justify-content:center; gap:.4rem .65rem;
+      font-size: clamp(1.25rem, 5vw, 1.8rem); font-weight:900; line-height:1;
+      margin:.35rem auto .85rem;
+    }
+    .hf-countdown__unit{ display:flex; flex-direction:column; align-items:center; min-width:2.4rem; }
+    .hf-countdown__num{ font-variant-numeric: tabular-nums; color:#fff; }
+    .hf-countdown__label{ margin-top:.22rem; font-size:.52rem; font-weight:700; letter-spacing:.16em; text-transform:uppercase; color:#a1a1aa; }
+    .hf-countdown__sep{ align-self:flex-start; color:#52525b; font-weight:700; }
+    .hf-countdown-status{ font-size:1.25rem; font-weight:900; margin:.35rem auto .85rem; color:#fff; }
   </style>
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png" />
   <link rel="apple-touch-icon" href="assets/favicon-512.png" />
-  <meta property="og:image" content="https://noahsarkhk2005.netlify.app/assets/protoss-poster.jpg?v=20260924-poster3" />
+  <meta property="og:image" content="https://noahsarkhk2005.netlify.app/assets/noahs-ark-2-5-poster.jpg" />
 </head>
 <body class="bg-metal-950 text-zinc-200 min-h-screen">
 
@@ -149,7 +159,7 @@
           <span class="lang-zh">EN</span><span class="lang-en lang-hidden">中文</span>
         </button>
       </div>
-      <nav class="site-nav__quick" aria-label="Current event"><a class='site-nav__quick-title' href='/tickets' title='Noah&#39;s Ark X Protoss 20th Anniversary'><span class="site-nav__quick-full">Noah's Ark X Protoss 20th Anniversary</span><span class="site-nav__quick-short" aria-hidden="true">Noah's Ark × Protoss</span></a></nav>
+      <nav class="site-nav__quick" aria-label="Noah's Ark 2.5"><a class="site-nav__quick-title" href="/tickets-noahs-ark-2-5" title="挪亞方舟 2.5｜Member Tickets"><span class="site-nav__quick-full"><span class="lang-zh">挪亞方舟 2.5</span><span class="lang-en lang-hidden">Noah's Ark 2.5</span></span><span class="site-nav__quick-short" aria-hidden="true"><span class="lang-zh">2.5 會員飛</span><span class="lang-en lang-hidden">2.5 Tickets</span></span></a></nav>
 
       <div class="site-nav__mobile-actions">
         <button type="button" onclick="toggleLang()" class="px-2.5 py-1 border border-zinc-700 rounded text-xs hover:border-red-600 transition" aria-label="Language">
@@ -200,17 +210,32 @@
         <span class="lang-en lang-hidden">The group-ticket offer has closed. Group packages are no longer on sale.</span>
       </p>
       <p>
-        <span class="lang-zh">單張門票仍然可以喺購票頁買。</span>
-        <span class="lang-en lang-hidden">Single tickets are still available on the tickets page.</span>
+        <span class="lang-zh">挪亞方舟 2.5 · 2027-01-09 · 星期六 · 17:30 準時開始 · ICON MUSIC</span>
+        <span class="lang-en lang-hidden">Noah's Ark 2.5 · Saturday 9 January 2027 · 17:30 HKT · ICON MUSIC</span>
       </p>
-      <a class="group-closed__cta" href="/tickets">
-        <span class="lang-zh">去購票頁</span>
-        <span class="lang-en lang-hidden">Go to tickets</span>
+      <div id="event-countdown" data-target="2027-01-09T17:30:00+08:00" aria-live="polite">
+        <span class="hf-countdown" data-cd-units>
+          <span class="hf-countdown__unit"><span class="hf-countdown__num" data-cd="d">--</span><span class="hf-countdown__label"><span class="lang-zh">天</span><span class="lang-en lang-hidden">Days</span></span></span>
+          <span class="hf-countdown__sep" aria-hidden="true">:</span>
+          <span class="hf-countdown__unit"><span class="hf-countdown__num" data-cd="h">--</span><span class="hf-countdown__label"><span class="lang-zh">時</span><span class="lang-en lang-hidden">Hrs</span></span></span>
+          <span class="hf-countdown__sep" aria-hidden="true">:</span>
+          <span class="hf-countdown__unit"><span class="hf-countdown__num" data-cd="m">--</span><span class="hf-countdown__label"><span class="lang-zh">分</span><span class="lang-en lang-hidden">Min</span></span></span>
+          <span class="hf-countdown__sep" aria-hidden="true">:</span>
+          <span class="hf-countdown__unit"><span class="hf-countdown__num" data-cd="s">--</span><span class="hf-countdown__label"><span class="lang-zh">秒</span><span class="lang-en lang-hidden">Sec</span></span></span>
+        </span>
+        <span class="hf-countdown-status" data-cd-status hidden>
+          <span class="lang-zh">今日 · 進行中</span>
+          <span class="lang-en lang-hidden">Today · Live</span>
+        </span>
+      </div>
+      <a class="group-closed__cta" href="/tickets-noahs-ark-2-5">
+        <span class="lang-zh">挪亞方舟 2.5 會員飛</span>
+        <span class="lang-en lang-hidden">Noah's Ark 2.5 member tickets</span>
       </a>
     </div>
 
     <p class="tickets-more">
-      <a href="/tickets"><span class="lang-zh">單張購票（預售／Metal Pass）→</span><span class="lang-en lang-hidden">Single tickets (Presale / Metal Pass) →</span></a>
+      <a href="/tickets-noahs-ark-2-5"><span class="lang-zh">挪亞方舟 2.5 會員飛 →</span><span class="lang-en lang-hidden">Noah's Ark 2.5 member tickets →</span></a>
       <a href="/bands"><span class="lang-zh">睇下演出樂隊 →</span><span class="lang-en lang-hidden">See the bands →</span></a>
     </p>
 
@@ -221,6 +246,40 @@
   </footer>
 
   <script>
+    (function () {
+      var TARGET_FALLBACK = '2027-01-09T17:30:00+08:00';
+      function pad(n) { return String(n).padStart(2, '0'); }
+      function parts(ms) {
+        var s = Math.max(0, Math.floor(ms / 1000));
+        var d = Math.floor(s / 86400); s %= 86400;
+        var h = Math.floor(s / 3600); s %= 3600;
+        var m = Math.floor(s / 60); s %= 60;
+        return { d: String(d), h: pad(h), m: pad(m), s: pad(s) };
+      }
+      function tick() {
+        var root = document.getElementById('event-countdown');
+        if (!root) return;
+        var units = root.querySelector('[data-cd-units]');
+        var status = root.querySelector('[data-cd-status]');
+        var target = Date.parse(root.getAttribute('data-target') || TARGET_FALLBACK);
+        if (isNaN(target)) target = Date.parse(TARGET_FALLBACK);
+        var diff = target - Date.now();
+        if (diff <= 0) {
+          if (units) units.hidden = true;
+          if (status) status.hidden = false;
+          return;
+        }
+        if (units) units.hidden = false;
+        if (status) status.hidden = true;
+        var map = parts(diff);
+        root.querySelectorAll('[data-cd]').forEach(function (node) {
+          var k = node.getAttribute('data-cd');
+          if (map[k] != null) node.textContent = map[k];
+        });
+      }
+      tick();
+      setInterval(tick, 1000);
+    })();
     var currentLang = 'zh';
     function toggleLang() {
       currentLang = currentLang === 'zh' ? 'en' : 'zh';
