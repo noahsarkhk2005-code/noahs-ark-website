@@ -65,7 +65,20 @@
     }
     .short-film-index__text{min-width:0;display:flex;flex-direction:column;gap:.2rem}
     .short-film-index__n{color:#ef4444;font-size:.68rem;font-weight:700;letter-spacing:.14em;font-family:var(--font-display)}
-    .short-film-index__title{font-family:var(--font-display);font-weight:600;font-size:.92rem;line-height:1.35}
+    /* Stack series + episode so every row breaks in the same place. One line only once the longest title fits. */
+    .short-film-index__title{
+      display:flex;flex-direction:column;align-items:flex-start;min-width:0;max-width:100%;
+      font-family:var(--font-display);font-weight:600;font-size:.84rem;line-height:1.28;letter-spacing:0;
+    }
+    .short-film-index__series,
+    .short-film-index__ep{white-space:nowrap;max-width:100%}
+    @media (max-width:359px){
+      .short-film-index__title{font-size:.72rem;line-height:1.25}
+      .short-film-index__thumb{flex-basis:6rem}
+    }
+    @media (min-width:540px){
+      .short-film-index__title{flex-direction:row;flex-wrap:nowrap;align-items:baseline;font-size:.92rem;line-height:1.35}
+    }
     .short-films-cta{justify-content:flex-start;margin-top:0;margin-bottom:1rem}
   </style>
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png" />
@@ -274,12 +287,12 @@
         </a>
       </div>
       <ol class="short-film-index">
-        <li><a href="/short-films#ep-1"><span class="short-film-index__thumb" style="background-image:url(https://i.ytimg.com/vi/qAAniW4SpSI/hqdefault.jpg)" aria-hidden="true"></span><span class="short-film-index__text"><span class="short-film-index__n">01</span><span class="short-film-index__title">Protoss神族 20周年宣傳片【第一集 】家法</span></span></a></li>
-        <li><a href="/short-films#ep-2"><span class="short-film-index__thumb" style="background-image:url(https://i.ytimg.com/vi/o7K8x8DYVWk/hqdefault.jpg)" aria-hidden="true"></span><span class="short-film-index__text"><span class="short-film-index__n">02</span><span class="short-film-index__title">Protoss神族 20周年宣傳片【第二集 】二五仔</span></span></a></li>
-        <li><a href="/short-films#ep-3"><span class="short-film-index__thumb" style="background-image:url(https://i.ytimg.com/vi/o4k_m3k1ass/hqdefault.jpg)" aria-hidden="true"></span><span class="short-film-index__text"><span class="short-film-index__n">03</span><span class="short-film-index__title">Protoss神族 20周年宣傳片【第三集 】20周年</span></span></a></li>
-        <li><a href="/short-films#ep-4"><span class="short-film-index__thumb" style="background-image:url(https://i.ytimg.com/vi/-xQkg90b5TU/hqdefault.jpg)" aria-hidden="true"></span><span class="short-film-index__text"><span class="short-film-index__n">04</span><span class="short-film-index__title">Protoss神族 20周年宣傳片【第四集 】同門</span></span></a></li>
-        <li><a href="/short-films#ep-5"><span class="short-film-index__thumb" style="background-image:url(https://i.ytimg.com/vi/hAMBzAXzTHg/hqdefault.jpg)" aria-hidden="true"></span><span class="short-film-index__text"><span class="short-film-index__n">05</span><span class="short-film-index__title">Protoss神族 20周年宣傳片【第五集 】食滑佢 !</span></span></a></li>
-        <li><a href="/short-films#ep-6"><span class="short-film-index__thumb" style="background-image:url(https://i.ytimg.com/vi/m9MWZ5JGJdU/hqdefault.jpg)" aria-hidden="true"></span><span class="short-film-index__text"><span class="short-film-index__n">06</span><span class="short-film-index__title">Protoss神族 20周年宣傳片【第六集 】陰曹地府 !</span></span></a></li>
+        <li><a href="/short-films#ep-1"><span class="short-film-index__thumb" style="background-image:url(https://i.ytimg.com/vi/qAAniW4SpSI/hqdefault.jpg)" aria-hidden="true"></span><span class="short-film-index__text"><span class="short-film-index__n">01</span><span class="short-film-index__title"><span class="short-film-index__series">Protoss神族 20周年宣傳片</span><span class="short-film-index__ep">【第一集 】家法</span></span></span></a></li>
+        <li><a href="/short-films#ep-2"><span class="short-film-index__thumb" style="background-image:url(https://i.ytimg.com/vi/o7K8x8DYVWk/hqdefault.jpg)" aria-hidden="true"></span><span class="short-film-index__text"><span class="short-film-index__n">02</span><span class="short-film-index__title"><span class="short-film-index__series">Protoss神族 20周年宣傳片</span><span class="short-film-index__ep">【第二集 】二五仔</span></span></span></a></li>
+        <li><a href="/short-films#ep-3"><span class="short-film-index__thumb" style="background-image:url(https://i.ytimg.com/vi/o4k_m3k1ass/hqdefault.jpg)" aria-hidden="true"></span><span class="short-film-index__text"><span class="short-film-index__n">03</span><span class="short-film-index__title"><span class="short-film-index__series">Protoss神族 20周年宣傳片</span><span class="short-film-index__ep">【第三集 】20周年</span></span></span></a></li>
+        <li><a href="/short-films#ep-4"><span class="short-film-index__thumb" style="background-image:url(https://i.ytimg.com/vi/-xQkg90b5TU/hqdefault.jpg)" aria-hidden="true"></span><span class="short-film-index__text"><span class="short-film-index__n">04</span><span class="short-film-index__title"><span class="short-film-index__series">Protoss神族 20周年宣傳片</span><span class="short-film-index__ep">【第四集 】同門</span></span></span></a></li>
+        <li><a href="/short-films#ep-5"><span class="short-film-index__thumb" style="background-image:url(https://i.ytimg.com/vi/hAMBzAXzTHg/hqdefault.jpg)" aria-hidden="true"></span><span class="short-film-index__text"><span class="short-film-index__n">05</span><span class="short-film-index__title"><span class="short-film-index__series">Protoss神族 20周年宣傳片</span><span class="short-film-index__ep">【第五集 】食滑佢 !</span></span></span></a></li>
+        <li><a href="/short-films#ep-6"><span class="short-film-index__thumb" style="background-image:url(https://i.ytimg.com/vi/m9MWZ5JGJdU/hqdefault.jpg)" aria-hidden="true"></span><span class="short-film-index__text"><span class="short-film-index__n">06</span><span class="short-film-index__title"><span class="short-film-index__series">Protoss神族 20周年宣傳片</span><span class="short-film-index__ep">【第六集 】陰曹地府 !</span></span></span></a></li>
       </ol>
     </section>
 
