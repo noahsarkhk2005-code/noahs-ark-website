@@ -32,6 +32,36 @@
       margin:0 0 .75rem;
     }
     .dave-feature{margin-top:.25rem}
+    .dave-intro{
+      display:grid;
+      grid-template-columns:minmax(0,16.5rem) minmax(0,1fr);
+      gap:1.25rem 1.75rem;
+      align-items:start;
+      margin-top:1.75rem;
+    }
+    .dave-photo{
+      margin:0;
+      max-width:16.5rem;
+      border:1px solid #3f3f46;
+      border-radius:.75rem;
+      overflow:hidden;
+      background:#09090b;
+    }
+    .dave-photo img{
+      display:block;
+      width:100%;
+      height:auto;
+    }
+    .dave-copy p{
+      margin:0 0 1rem;
+      color:#d4d4d8;
+      font-size:.95rem;
+      line-height:1.75;
+    }
+    .dave-copy p:last-child{margin-bottom:0}
+    @media (max-width:720px){
+      .dave-intro{grid-template-columns:1fr}
+    }
   </style>
 </head>
 <body class="bg-metal-950 text-zinc-200 min-h-screen">
@@ -121,6 +151,17 @@
         <span class="lang-en lang-hidden">Watch on YouTube</span>
       </a>
     </div>
+
+    <section class="dave-intro" aria-label="Dave Wu">
+      <figure class="dave-photo">
+        <img src="assets/dave-wu-photo.jpg" alt="Dave Wu（胡遠宏）" width="1172" height="1259" decoding="async" />
+      </figure>
+      <div class="dave-copy">
+        <p>Dave Wu（胡遠宏）是挪亞方舟的聲音工程師，也是激流金屬樂隊慘慘豬的結他手，現任香港演藝學院聲音及媒體製作講師。</p>
+        <p>在這段訪問精華裡，他談到香港本地樂隊現場演出常見的問題。樂隊若沒有預先交出更新而完整的 technical rider 和 stage plot，到場才找插位、擺樂器，容易耗時間，也容易生出無謂的爭執。結他音箱、低音音箱和鼓本身會在空間裡發聲，舞台音量若太大，尤其在較小的場地，調音師在台前混音能控制的範圍就會變少。soundcheck 和正式演出的力度不一致，或者 soundcheck 之後自己再調音箱、效果器而沒有告知，調音師就無法預先掌握變化。他也提到，很多問題其實是最基本的：結他或咪線沒有插實。</p>
+        <p>和調音師合作，他建議預早把當日演出需要告訴場地和聲音工程師，並交齊 technical rider 與舞台位置圖，讓舞台可以預先準備好。soundcheck 盡量按正式演出的力度去玩，不要特別大力或特別細聲；之後若會加大力度或改設定，先講一聲。舞台音量要顧及場地大小。若有預算或朋友可以帶熟悉樂隊的聲音工程師，對方可以幫忙準備資料和監聽。調音色時要想整個樂隊在混音裡的平衡，而不是只求自己聽得舒服；鼓手尤其要按場地空間、演出和觀眾去演奏。</p>
+      </div>
+    </section>
   </main>
 
   <footer class="border-t border-zinc-900 py-8 text-center text-sm text-zinc-600">
