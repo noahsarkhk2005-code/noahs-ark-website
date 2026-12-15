@@ -31,6 +31,10 @@
       color:#fafafa;
       margin:0 0 .75rem;
     }
+    /* Narrow phones: the full title is one line, so the last character is not left alone. */
+    @media (max-width:480px){
+      .dave-title{font-size:clamp(0.95rem, 4.85vw, 1.35rem)}
+    }
     .dave-feature{margin-top:.25rem}
     .dave-intro{
       display:grid;
