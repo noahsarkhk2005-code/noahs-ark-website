@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+
+# Staff door scanner, production teleprompter, and API. Not public pages.
+Disallow: /gate
+Disallow: /door-scan
+Disallow: /teleprompter
+Disallow: /api/
+Disallow: /.netlify/
+
+Sitemap: https://noahsarkhk2005.netlify.app/sitemap.xml
