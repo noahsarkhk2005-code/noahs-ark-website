@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>神族 20 週年演唱會 | 過往活動</title>
+  <meta name="description" content="神族 20 週年演唱會 Protoss 20th Anniversary — 5 Dec 2026, MOM Livehouse. 神族、秋紅、門生. Presented by 挪亞方舟文化傳播有限公司." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;700;900&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/style.css?v=20260924-storyscroll" />
+  <style>
+    /* Org identity hidden until confirmed. Add class="show-org" on <html> to publish. */
+    html:not(.show-org) .org-public { display: none !important; }
+    html.show-org .hide-when-org { display: none !important; }
+  </style>
+</head>
+<body class="bg-metal-950 text-zinc-200 min-h-screen">
+  <div class="site-bg" aria-hidden="true">
+    <div class="site-bg__glow"></div>
+    <div class="site-bg__grain"></div>
+    <div class="site-bg__vignette"></div>
+  </div>
+
+  <div class="site-content">
+  <nav class="site-nav" id="site-nav">
+    <div class="site-nav__bar">
+      <a href="index.html" class="site-nav__logo" aria-label="Noah's Ark home">
+        <picture>
+          <source srcset="assets/logo-nav.webp" type="image/webp" />
+          <img src="assets/logo-nav-white.png" alt="Noah's Ark" width="213" height="120" class="site-nav__logo-img" decoding="async" />
+        </picture>
+      </a>
+      <div class="site-nav__desktop">
+        <a href="tickets.html" class="hover:text-red-500 transition"><span class="lang-zh">購票</span><span class="lang-en lang-hidden">Tickets</span></a>
+        <a href="/tickets-noahs-ark-2-5" class="hover:text-red-500 transition"><span class="lang-zh">2.5 會員</span><span class="lang-en lang-hidden">2.5 Tickets</span></a>
+        <a href="videos.html" class="hover:text-red-500 transition"><span class="lang-zh">影音</span><span class="lang-en lang-hidden">Media</span></a>
+        <a href="/dave-wu" class="hover:text-red-500 transition">Dave Wu</a>
+        <a href="merch.html" class="hover:text-red-500 transition"><span class="lang-zh">商品</span><span class="lang-en lang-hidden">Merch</span></a>
+        <a href="events.html" class="text-red-500"><span class="lang-zh">過往活動</span><span class="lang-en lang-hidden">Events</span></a>
+        <a href="index.html#mission" class="hover:text-red-500 transition">宗旨 Mission</a>
+        <button type="button" onclick="toggleLang()" class="px-3 py-1 border border-zinc-700 rounded text-xs hover:border-red-600 transition">
+          <span class="lang-zh">EN</span><span class="lang-en lang-hidden">中文</span>
+        </button>
+      </div>
+      <nav class="site-nav__quick" aria-label="Noah's Ark 2.5"><a class="site-nav__quick-title" href="/tickets-noahs-ark-2-5" title="挪亞方舟 2.5｜Member Tickets"><span class="site-nav__quick-full"><span class="lang-zh">挪亞方舟 2.5</span><span class="lang-en lang-hidden">Noah's Ark 2.5</span></span><span class="site-nav__quick-short" aria-hidden="true"><span class="lang-zh">2.5 會員飛</span><span class="lang-en lang-hidden">2.5 Tickets</span></span></a></nav>
+
+      <div class="site-nav__mobile-actions">
+        <button type="button" onclick="toggleLang()" class="px-2.5 py-1 border border-zinc-700 rounded text-xs hover:border-red-600 transition" aria-label="Language">
+          <span class="lang-zh">EN</span><span class="lang-en lang-hidden">中文</span>
+        </button>
+        <button type="button" class="site-nav__burger" id="nav-toggle" aria-expanded="false" aria-controls="nav-drawer" aria-label="Menu" onclick="toggleNav()">
+          <svg class="site-nav__burger-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="site-nav__drawer" id="nav-drawer">
+      <a href="tickets.html" onclick="closeNav()"><span class="lang-zh">購票</span><span class="lang-en lang-hidden">Tickets</span></a>
+      <a href="/tickets-noahs-ark-2-5" onclick="closeNav()"><span class="lang-zh">2.5 會員</span><span class="lang-en lang-hidden">2.5 Tickets</span></a>
+      <a href="videos.html" onclick="closeNav()"><span class="lang-zh">影音</span><span class="lang-en lang-hidden">Media</span></a>
+      <a href="/dave-wu" onclick="closeNav()">Dave Wu</a>
+      <a href="merch.html" onclick="closeNav()"><span class="lang-zh">商品</span><span class="lang-en lang-hidden">Merch</span></a>
+      <a href="events.html" class="is-active" onclick="closeNav()"><span class="lang-zh">過往活動</span><span class="lang-en lang-hidden">Events</span></a>
+      <a href="index.html" onclick="closeNav()"><span class="lang-zh">首頁</span><span class="lang-en lang-hidden">Home</span></a>
+    </div>
+  </nav>
+
+  <main class="max-w-4xl mx-auto px-4 py-10">
+    <p class="text-sm mb-6">
+      <a href="events.html" class="text-red-500 hover:text-red-400">
+        <span class="lang-zh">← 過往活動</span>
+        <span class="lang-en lang-hidden">← Past events</span>
+      </a>
+    </p>
+
+    <div class="event-detail">
+      <div class="event-detail__poster">
+        <picture>
+          <source srcset="assets/protoss-poster.webp" type="image/webp" />
+          <img src="assets/protoss-poster.jpg" alt="神族 20 週年演唱會 Protoss 20th Anniversary poster" width="1364" height="2048" decoding="async" />
+        </picture>
+      </div>
+      <div>
+        <p class="text-red-600 text-xs tracking-[0.3em] font-bold mb-2">5 DEC 2026</p>
+        <h1 class="text-3xl md:text-4xl font-black mb-2">
+          <span class="lang-zh">神族 20 週年演唱會</span>
+          <span class="lang-en lang-hidden">Protoss 20th Anniversary</span>
+        </h1>
+        <p class="text-zinc-200 font-semibold mb-1">
+          <span class="lang-zh">Protoss 20th Anniversary</span>
+          <span class="lang-en lang-hidden">神族 20 週年演唱會</span>
+        </p>
+        <p class="text-zinc-400 text-sm mb-6">
+          <span class="lang-zh">MOM Livehouse · 19:00</span>
+          <span class="lang-en lang-hidden">MOM Livehouse · 19:00</span>
+        </p>
+        <div class="text-sm text-zinc-300 space-y-3 leading-relaxed mb-6">
+          <p class="lang-zh">
+            2026年12月5日，神族 20 週年演唱會於 MOM Livehouse 舉行。同場演出：神族、秋紅、門生。
+          </p>
+          <p class="lang-en lang-hidden">
+            On 5 December 2026, Protoss 20th Anniversary was held at MOM Livehouse. Line-up: Protoss, Qiu Hong, and Mun Sang.
+          </p>
+          <p class="lang-zh">
+            主辦：挪亞方舟文化傳播有限公司。
+          </p>
+          <p class="lang-en lang-hidden">
+            Presented by Noah's Ark Culture Communication Company Limited.
+          </p>
+        </div>
+        <h2 class="text-xs tracking-[0.2em] font-bold text-red-500 mb-3">LINE-UP</h2>
+        <ul class="text-sm text-zinc-200 space-y-1.5 mb-8">
+          <li>神族 Protoss</li>
+          <li>秋紅 Qiu Hong</li>
+          <li>門生 Mun Sang</li>
+        </ul>
+        <p>
+          <a href="event-noahs-ark-2.html" class="text-sm text-red-500 hover:text-red-400">
+            <span class="lang-zh">上一場：Noah's Ark II →</span>
+            <span class="lang-en lang-hidden">Previous: Noah's Ark II →</span>
+          </a>
+        </p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="border-t border-zinc-900 py-8 text-center text-sm text-zinc-600">
+    <p class="mb-1">© 2026 挪亞方舟文化傳播有限公司 / Noah's Ark Culture Communication Company Limited</p>
+    <p class="mt-2"><a href="/tickets-noahs-ark-2-5" class="text-zinc-500 hover:text-red-500 transition"><span class="lang-zh">挪亞方舟 2.5 會員飛</span><span class="lang-en lang-hidden">Noah's Ark 2.5 member tickets</span></a></p>
+  </footer>
+  <script>
+    let currentLang = 'zh';
+    function toggleLang() {
+      currentLang = currentLang === 'zh' ? 'en' : 'zh';
+      document.querySelectorAll('.lang-zh').forEach(el => el.classList.toggle('lang-hidden', currentLang === 'en'));
+      document.querySelectorAll('.lang-en').forEach(el => el.classList.toggle('lang-hidden', currentLang === 'zh'));
+      document.documentElement.lang = currentLang === 'zh' ? 'zh-HK' : 'en';
+    }
+    function toggleNav() {
+      var nav = document.getElementById('site-nav');
+      var btn = document.getElementById('nav-toggle');
+      if (!nav) return;
+      var open = nav.classList.toggle('is-open');
+      if (btn) btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    }
+    function closeNav() {
+      var nav = document.getElementById('site-nav');
+      var btn = document.getElementById('nav-toggle');
+      if (nav) nav.classList.remove('is-open');
+      if (btn) btn.setAttribute('aria-expanded', 'false');
+    }
+  </script>
+  </div>
+</body>
+</html>
